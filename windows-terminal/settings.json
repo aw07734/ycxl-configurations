@@ -62,7 +62,7 @@
             "font": 
             {
                 "builtinGlyphs": false,
-                "face": "'JetBrainsMono Nerd Font', 'Sarasa Term SC'",
+                "face": "'JetBrainsMono Nerd Font', 'Noto Sans SC'",
                 "features": {},
                 "size": 12
             },
@@ -80,7 +80,7 @@
             {
                 "altGrAliasing": true,
                 "closeOnExit": "automatic",
-                "commandline": "D:\\Program Files\\Git\\bin\\bash.exe",
+                "commandline": "C:\\Users\\HP\\scoop\\apps\\git\\current\\bin\\bash.exe",
                 "cursorShape": "bar",
                 "font": 
                 {
@@ -89,7 +89,7 @@
                 "guid": "{7f96f99e-331b-49eb-9563-85aba45b8d5f}",
                 "hidden": false,
                 "historySize": 9001,
-                "icon": "D:\\Program Files\\Git\\mingw64\\share\\git\\git-for-windows.ico",
+                "icon": "C:\\Users\\HP\\scoop\\apps\\git\\current\\ucrt64\\share\\git\\git-for-windows.ico",
                 "name": "Git Bash",
                 "padding": "8, 8, 8, 8",
                 "snapOnInput": true,
